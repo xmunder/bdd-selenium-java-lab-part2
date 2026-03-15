@@ -55,6 +55,4 @@ bdd-java/target/
 
 ### Evidencia de reportes
 
-Aqui puedes adjuntar una imagen con el resultado de los reportes generados:
-
 ![Resultado de los reportes](https://i.ibb.co/TMf5LSYD/cucumber.png)
