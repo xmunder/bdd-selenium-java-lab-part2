@@ -19,6 +19,7 @@ public class Hooks {
         if (driver == null) {
             ChromeOptions options = new ChromeOptions();
             options.addArguments("--window-size=1400,900");
+            options.addArguments("--headless=new");
             driver = new RemoteWebDriver(new URL(getSeleniumUrl()), options);
         }
     }
