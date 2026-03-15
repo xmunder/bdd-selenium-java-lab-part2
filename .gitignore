@@ -1,2 +1,7 @@
 bdd-selenium-lab/
 **/target/
+**/bin/
+**/.project
+**/.classpath
+**/.factorypath
+**/.settings/
